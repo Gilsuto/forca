@@ -1,0 +1,50 @@
+<!DOCTYPE html> 
+<!-- Define que o documento é HTML5 -->
+
+<html lang="pt-br">
+<!-- Define o idioma como português do Brasil -->
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Permite usar acentos e caracteres especiais -->
+
+  <title>Jogo da Forca</title>
+  <!-- Título que aparece na aba do navegador -->
+
+  <link rel="stylesheet" href="style.css">
+  <!-- Conecta o arquivo CSS -->
+</head>
+
+<body>
+
+  <div class="container">
+    <!-- Caixa principal do jogo -->
+
+    <h1>🎮 Jogo da Forca</h1>
+    <!-- Título do jogo -->
+
+    <p id="palavra"></p>
+    <!-- Aqui vai aparecer a palavra oculta (____) -->
+
+    <input type="text" id="letra" maxlength="1" placeholder="Digite uma letra">
+    <!-- Campo onde o jogador digita UMA letra -->
+    <!-- maxlength="1" impede digitar mais de 1 caractere -->
+
+    <button onclick="verificarLetra()">Chutar</button>
+    <!-- Quando clicar, executa a função verificarLetra() -->
+
+    <p id="mensagem"></p>
+    <!-- Aqui aparece mensagem de vitória ou derrota -->
+
+    <p>Tentativas restantes: <span id="tentativas">6</span></p>
+    <!-- Mostra quantas tentativas ainda restam -->
+
+    <button onclick="reiniciarJogo()">Reiniciar</button>
+    <!-- Reinicia o jogo -->
+
+  </div>
+
+  <script src="script.js"></script>
+  <!-- Conecta o JavaScript -->
+</body>
+</html>

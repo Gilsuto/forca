@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif; 
+  /* Fonte do texto */
+
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  /* Fundo em degradê */
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  /* Centraliza tudo no meio da tela */
+
+  color: white;
+  /* Cor do texto */
+}
+
+.container {
+  background: rgba(0,0,0,0.6);
+  /* Fundo escuro transparente */
+
+  padding: 30px;
+  /* Espaçamento interno */
+
+  border-radius: 15px;
+  /* Bordas arredondadas */
+
+  text-align: center;
+  width: 350px;
+}
+
+input {
+  padding: 8px;
+  font-size: 16px;
+  width: 50px;
+  text-align: center;
+  /* Centraliza a letra digitada */
+}
+
+button {
+  padding: 8px 12px;
+  margin-top: 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+}
+
+button:hover {
+  opacity: 0.8;
+  /* Efeito ao passar o mouse */
+}
+
+#palavra {
+  font-size: 24px;
+  letter-spacing: 5px;
+  /* Espaçamento entre as letras */
+}
